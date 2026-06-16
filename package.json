@@ -1,14 +1,20 @@
 {
   "name": "booklab",
   "version": "1.0.0",
-  "description": "RESTful API for managing books — built with Express.js and MongoDB (Mongoose)",
+  "description": "RESTful API for managing books \u2014 built with Express.js and MongoDB (Mongoose)",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
+    "start": "node init && node src/server.js",
     "test": "jest --forceExit --detectOpenHandles",
     "test:watch": "jest --watch --forceExit --detectOpenHandles"
   },
-  "keywords": ["books", "api", "express", "mongoose", "mongodb"],
+  "keywords": [
+    "books",
+    "api",
+    "express",
+    "mongoose",
+    "mongodb"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
